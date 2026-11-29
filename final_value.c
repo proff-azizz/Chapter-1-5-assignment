@@ -5,9 +5,10 @@ int main()
     int n;
     printf("Enter the value you want : ");
     scanf("%d",&n);
-    n+=10;
+    n+=10; // n = n + 10=20 
     n*=2;
     n-=5;
-    printf("%d",n);
+    printf("%d\n",n);
+     
     return 0;
 }
